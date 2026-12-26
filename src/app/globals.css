@@ -3,21 +3,35 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #3b2f2a;
+  --background:
+    radial-gradient(circle at 15% 20%, rgba(255, 183, 148, 0.55), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(248, 165, 178, 0.45), transparent 45%),
+    linear-gradient(160deg, #fff8f0 0%, #ffeadb 50%, #fbe0dc 100%);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #f6ece6;
+    --background:
+      radial-gradient(circle at 15% 20%, rgba(194, 98, 62, 0.35), transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(150, 66, 90, 0.35), transparent 45%),
+      linear-gradient(160deg, #1f1715 0%, #271b18 50%, #24171a 100%);
   }
 }
 
 body {
   color: var(--foreground);
+  word-break: keep-all;
+}
+
+/* 스크롤해도 배경이 고정되도록 별도 레이어에 그립니다 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 @layer utilities {

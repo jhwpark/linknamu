@@ -12,7 +12,7 @@ export default function Profile({ name, bio, imageUrl }: ProfileProps) {
         <img
           src={imageUrl}
           alt={`${name} 프로필 사진`}
-          className="h-28 w-28 rounded-full object-cover"
+          className="h-28 w-28 rounded-full object-cover shadow-[0_12px_32px_rgba(150,70,30,0.28)] ring-4 ring-white/70 dark:ring-white/10"
         />
       ) : (
         <div
@@ -22,8 +22,8 @@ export default function Profile({ name, bio, imageUrl }: ProfileProps) {
           {name.charAt(0)}
         </div>
       )}
-      <h1 className="mt-4 text-xl font-bold">{name}</h1>
-      <p className="mt-1 text-sm text-gray-600">{bio}</p>
+      <h1 className="mt-5 text-2xl font-bold tracking-tight">{name}</h1>
+      <p className="mt-1.5 text-sm opacity-70">{bio}</p>
     </header>
   );
 }

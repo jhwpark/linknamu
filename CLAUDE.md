@@ -24,4 +24,5 @@ Linktree처럼 내 모든 링크를 한 페이지에 모아두고
 - TypeScript 사용
 - 컴포넌트는 src/components/ 아래에 작성
 - 환경 변수는 .env.local에 저장 (절대 커밋하지 않음)
+- MongoDB 접속 문자열의 환경 변수 이름은 `MONGODB_URI`
 - 모바일 우선 반응형 디자인
